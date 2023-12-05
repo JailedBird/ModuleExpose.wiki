@@ -1,6 +1,4 @@
-# [ModuleExpose](https://github.com/JailedBird/ModuleExpose)
-
-文档目录：
+**文档目录：**
 
 - [1、模块暴露](https://github.com/JailedBird/ModuleExpose/wiki/1%E3%80%81%E6%A8%A1%E5%9D%97%E6%9A%B4%E9%9C%B2)
 - [2、接入方式](https://github.com/JailedBird/ModuleExpose/wiki/2%E3%80%81%E6%8E%A5%E5%85%A5%E6%96%B9%E5%BC%8F)
