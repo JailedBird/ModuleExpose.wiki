@@ -22,5 +22,7 @@ ModuleExpose方案使用模块暴露&依赖注入框架Hilt的方式，实现模
 
 示例图：
 
-![image-20231205111636714](https://zhaojunchen-1259455842.cos.ap-nanjing.myqcloud.com//imgimage-20231205111636714.png)
+![image-20231206141629690](https://zhaojunchen-1259455842.cos.ap-nanjing.myqcloud.com//imgimage-20231206141629690.png)
+
+
 
